@@ -72,11 +72,6 @@ Key features:
 
 [Open live application →](https://lingualab.streamlit.app/)
 
-### Calendar
-A separate software project.
-
-[View repository →](https://github.com/AntonijaKezic/Calendar)
-
 ---
 
 ## Currently Learning
