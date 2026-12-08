@@ -83,7 +83,7 @@ Optimization of a Battery Energy Storage System using Mixed-Integer Linear Progr
 
 <div align="center">
 
-[![Strukture](https://github.com/AntonijaKezic/LinguaLab_1.git)](https://github.com/AntonijaKezic/LinguaLab1.git)
+[![SpeechLanguagePathologyApp](https://github.com/AntonijaKezic/LinguaLab_1.git)](https://github.com/AntonijaKezic/LinguaLab1.git)
 
 [![Calendar](https://github-readme-stats.vercel.app/api/pin/?username=AntonijaKezic&repo=Calendar&theme=github_dark&hide_border=true&bg_color=0D1117)](https://github.com/AntonijaKezic/Calendar)
 
